@@ -35,7 +35,7 @@
 		// will get us closer.
 		var lineCounts = input
 			.reReplace( "\r\n?", chr( 10 ), "all" )
-			.reMatch( "[^\n]*" )
+			.listToArray( chr( 10 ), true )
 			.map(
 				( line ) => {
 
