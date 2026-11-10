@@ -10,8 +10,8 @@ services:
   # - Password: commandbox
   cfml:
     build:
-      context: "./cfml/"
-      dockerfile: "docker/Dockerfile"
+      context: "./cfml/docker/"
+      dockerfile: "Dockerfile"
     ports:
       - "80:8080"
       - "443:8443" # SSL certificate provided via server.json

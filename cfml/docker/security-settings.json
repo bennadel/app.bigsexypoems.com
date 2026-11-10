@@ -1,0 +1,15 @@
+{
+	"mcp": {
+		"commandWhitelist": []
+	},
+	"outboundNetwork": {
+		"defaultAction": "allow",
+		"allowList": [
+			"http://127.0.0.1:8080/*"
+		],
+		"denyList": [],
+		"blockPrivateNetworks": true,
+		"blockLinkLocal": true,
+		"blockMetadataServices": true
+	}
+}
