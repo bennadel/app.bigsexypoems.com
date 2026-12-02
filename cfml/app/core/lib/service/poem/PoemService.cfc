@@ -139,7 +139,7 @@ component {
 
 		}
 
-		return content.reMatch( "[^\n]*" );
+		return content.listToArray( chr( 10 ), true );
 
 	}
 
